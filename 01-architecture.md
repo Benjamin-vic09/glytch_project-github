@@ -5,14 +5,15 @@
 
 - Identify the architectural pattern selected for TraceIT.
 The architecture of TraceIT will be based upon a Three-Tier Architecure.
-This architectural design was seen as best suitable, due to it's ability to split the major operations required in TraceIT.
 The layers seen in the architectural approach are:
 - The Presentation Layer (Frontend)
 - The Application Layer (API)
 - The Data Layer (Database)
 
-  
 - Explain the selected architecture and why it is suitable.
+This architectural design was seen as best suitable, due to it's ability to split the major operations required in TraceIT.
+These separations will be seen in the frontend, API and the database.
+
 - Discuss its benefits, including maintainability, scalability, security, and flexibility.
 - Briefly compare it with alternative approaches.
 
