@@ -47,7 +47,7 @@ This will allow users to access the system online without requiring the database
 
 ### What We Plan to Buy or Use as a Service
 
-1. **Domain Name:** To TraceIT  a recognizable web address.
+1. **Domain Name:** To make TraceIT  a recognizable web address.
 2. **Cloud Hosting:** To make TraceIT accessible online.
 3. **Database Hosting:** To host our PostgreSQL database using Supabase.
 4. **Cloud Storage:** To store pictures of lost and found items.
