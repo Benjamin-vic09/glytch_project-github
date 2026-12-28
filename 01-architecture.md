@@ -16,9 +16,7 @@ This architecture was selected for its maintainability, scalability, security an
 
 Handles the user interface, including item reporting, searching and submitting claims. It communicates with the backend through API requests.
 
-**Technologies:**
-- **React.js:** Supports reusable and interactive components.
-- **Tailwind CSS:** Simplifies responsive interface development.
+The tools used will be React.js to build the user interface and Tailwind CSS in the place of regular CSS quicker interface customization.
 
 ### 6.2.2 Application Layer
 
