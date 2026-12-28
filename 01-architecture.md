@@ -2,9 +2,9 @@
 
 ## 6.1 Architectural Approach
 
-TraceIT will adopt a **Three-Tier Architecture** to separate its major operations into three layers: Presentation, Application and Data.
+TraceIT will adopt a Three-Tier Architecture to split its major operations into three layers: Presentation, Application and Data.
 
-This architecture was selected for its maintainability, scalability, security and flexibility. It also provides a clear separation of responsibilities.
+This architecture was selected for its maintainability, organization, security and flexibility. It also provides a clear separation of responsibilities.
 
 - **Proposed Architecture:** Three-Tier Architecture.
 - **Backend Structure:** Modular Monolithic Architecture.
@@ -14,7 +14,7 @@ This architecture was selected for its maintainability, scalability, security an
 
 ### 6.2.1 Presentation Layer
 
-Handles the user interface, including item reporting, searching and submitting claims. It communicates with the backend through API requests.
+Handles the user interface, item reporting, searching and submitting claims. It communicates with the backend through API requests.
 
 The tools used will be React.js to build the user interface and Tailwind CSS in the place of regular CSS quicker interface customization.
 
