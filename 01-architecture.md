@@ -2,13 +2,13 @@
 
 ## 6.1 Architectural Approach
 
-TraceIT will adopt a **Three-Tier Architecture** to separate its major operations into three layers:
+TraceIT will use a Three-Tier Architecture to split its major operations into three layers:
 
-- **Presentation Layer:** Handles user interactions.
-- **Application Layer:** Processes requests and executes business logic.
-- **Data Layer:** Stores and manages system data.
+- Presentation Layer: Handles user interactions.
+- Application Layer: Processes requests and executes business logic.
+- Data Layer: Stores and manages system data.
 
-This architecture was selected to improve maintainability, scalability, security and flexibility. It also provides a simpler alternative to microservices while maintaining clear separation of responsibilities.
+This architecture was selected to lay a solid foundation of maintainability, security, and organization. It also provides a simpler alternative to microservices while maintaining clear separation of responsibilities.
 
 - **Proposed Architecture:** Three-Tier Architecture.
 - **Backend Structure:** Modular Monolithic Architecture.
