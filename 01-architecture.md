@@ -2,7 +2,7 @@
 
 ## 6.1 Architectural Approach
 
-TraceIT will adopt a Three-Tier Architecture to split its major operations into three layers: Presentation, Application and Data.
+TraceIT will use a Three-Tier Architecture to split its major operations into three layers: Presentation, Application and Data.
 
 This architecture was selected for its maintainability, organization, security and flexibility. It also provides a clear separation of responsibilities.
 
@@ -20,13 +20,14 @@ The tools used will be React.js to build the user interface and Tailwind CSS in 
 
 ### 6.2.2 Application Layer
 
-Processes requests, manages authentication, validates input and executes business logic. Requests are handled through routes, middleware, controllers, services and models.
+This layer will handle request processing, authentication management, input validation and business logic execution.
 
-**Technologies:**
-- **Node.js:** Supports server-side JavaScript.
-- **Express.js:** Simplifies REST API development.
-- **JWT:** Provides token-based authentication.
-- **bcrypt:** Securely hashes user passwords.
+The tools that will be used include:
+
+- **Node.js:** To provide an environment for the backend to run
+- **Express.js:** To simplify API development and to handle requests
+- **JWT (JSON Web Token):** For authentication and authorization
+- **bcrypt:** To securely hash user passwords
 
 ### 6.2.3 Data Layer
 
