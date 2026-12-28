@@ -27,7 +27,7 @@ The tools that will be used include:
 - **Node.js:** To provide an environment for the backend to run
 - **Express.js:** To simplify API development and to handle requests
 - **JWT (JSON Web Token):** For authentication and authorization
-- **bcrypt:** To securely hash user passwords
+- **bcrypt:** To hide user passwords with hashes
 
 ### 6.2.3 Data Layer
 
