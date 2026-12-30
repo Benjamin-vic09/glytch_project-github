@@ -1,6 +1,6 @@
-# 6. System Architecture and Technical Design
+# System Architecture and Technical Design
 
-## 6.1 Architectural Approach
+## Architectural Approach
 
 TraceIT will use a Three-Tier Architecture to split its major operations into three layers: Presentation, Application and Data.
 
@@ -10,15 +10,15 @@ This architecture was selected for its maintainability, organization, security a
 - **Backend Structure:** Modular Monolithic Architecture.
 - **Code Organization:** MVC principles.
 
-## 6.2 Architectural Layers
+## Architectural Layers
 
-### 6.2.1 Presentation Layer
+### Presentation Layer
 
 Handles the user interface, item reporting, searching and submitting claims. It communicates with the backend through API requests.
 
 The tools used will be React.js to build the user interface and Tailwind CSS in the place of regular CSS quicker interface customization.
 
-### 6.2.2 Application Layer
+### Application Layer
 
 This layer will handle request processing, authentication management, input validation and business logic execution.
 
@@ -29,7 +29,7 @@ The tools that will be used include:
 - **JWT (JSON Web Token):** For authentication and authorization
 - **bcrypt:** To hide user passwords with hashes
 
-### 6.2.3 Data Layer
+### Data Layer
 
 This layer will be responsible for storing, retrieving and managing data in the database
 
