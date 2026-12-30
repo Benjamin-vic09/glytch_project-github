@@ -31,10 +31,9 @@ The tools that will be used include:
 
 ### 6.2.3 Data Layer
 
-Stores, retrieves and manages system information while maintaining relationships between database entities.
+This layer will be responsible for storing, retrieving and managing data in the database
 
-**Technology:**
-- **PostgreSQL:** Supports relational data management, integrity and efficient querying.
+The tool that will be utilized here is PostgreSQL, for its ability to effectively manage data-related operations
 
 ## 6.3 Backend Components
 
